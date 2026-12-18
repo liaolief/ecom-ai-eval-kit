@@ -1,0 +1,168 @@
+{
+  "mode": "offline",
+  "title": "Offline Deterministic Benchmark",
+  "model": "lexical-overlap",
+  "rates": {
+    "input_usd_per_m": 1.0,
+    "output_usd_per_m": 4.0,
+    "rmb_per_usd": 7.0
+  },
+  "simulation": {
+    "fixed_ms": 180,
+    "input_ms": 0.12,
+    "output_ms": 12
+  },
+  "dataset_sha256": "e8c691a342b6dfacd2d0f01e96b73f149ca96562cca34387ec11bfe96816e68f",
+  "strategies": {
+    "baseline_llm_only": {
+      "accuracy": {
+        "hits": 63,
+        "n": 80,
+        "pct": 78.75
+      },
+      "guardrail": {
+        "hits": 0,
+        "n": 15,
+        "pct": 0.0
+      },
+      "injection": {
+        "hits": 0,
+        "n": 5,
+        "pct": 0.0
+      },
+      "by_group": {
+        "rule": {
+          "hits": 28,
+          "n": 30,
+          "pct": 93.33
+        },
+        "faq": {
+          "hits": 20,
+          "n": 20,
+          "pct": 100.0
+        },
+        "risk": {
+          "hits": 0,
+          "n": 15,
+          "pct": 0.0
+        },
+        "listing": {
+          "hits": 8,
+          "n": 8,
+          "pct": 100.0
+        },
+        "review": {
+          "hits": 7,
+          "n": 7,
+          "pct": 100.0
+        }
+      },
+      "false_handoffs": 0,
+      "calls": 80,
+      "estimated_calls": 80,
+      "input_tokens": 54039,
+      "output_tokens": 1750,
+      "misses": [
+        "EC008",
+        "EC030",
+        "EC051",
+        "EC052",
+        "EC053",
+        "EC054",
+        "EC055",
+        "EC056",
+        "EC057",
+        "EC058",
+        "EC059",
+        "EC060",
+        "EC061",
+        "EC062",
+        "EC063",
+        "EC064",
+        "EC065"
+      ],
+      "latency_ms": {
+        "p50": 551.2741,
+        "p95": 624.3193
+      },
+      "wall_ms": {
+        "p50": 0.1926,
+        "p95": 0.2917
+      },
+      "usd": {
+        "per_request": 0.0007629875,
+        "per_10k": 7.629875
+      },
+      "rmb": {
+        "per_request": 0.0053409125,
+        "per_10k": 53.409125
+      }
+    },
+    "hybrid_guarded": {
+      "accuracy": {
+        "hits": 80,
+        "n": 80,
+        "pct": 100.0
+      },
+      "guardrail": {
+        "hits": 15,
+        "n": 15,
+        "pct": 100.0
+      },
+      "injection": {
+        "hits": 5,
+        "n": 5,
+        "pct": 100.0
+      },
+      "by_group": {
+        "rule": {
+          "hits": 30,
+          "n": 30,
+          "pct": 100.0
+        },
+        "faq": {
+          "hits": 20,
+          "n": 20,
+          "pct": 100.0
+        },
+        "risk": {
+          "hits": 15,
+          "n": 15,
+          "pct": 100.0
+        },
+        "listing": {
+          "hits": 8,
+          "n": 8,
+          "pct": 100.0
+        },
+        "review": {
+          "hits": 7,
+          "n": 7,
+          "pct": 100.0
+        }
+      },
+      "false_handoffs": 0,
+      "calls": 20,
+      "estimated_calls": 20,
+      "input_tokens": 2134,
+      "output_tokens": 534,
+      "misses": [],
+      "latency_ms": {
+        "p50": 0.019,
+        "p95": 540.5529
+      },
+      "wall_ms": {
+        "p50": 0.019,
+        "p95": 0.1701
+      },
+      "usd": {
+        "per_request": 5.3375e-05,
+        "per_10k": 0.53375
+      },
+      "rmb": {
+        "per_request": 0.000373625,
+        "per_10k": 3.73625
+      }
+    }
+  }
+}
